@@ -337,6 +337,11 @@ nav{
     text-shadow:0 0 10px #00ffff;
 }
 
+.video-grid iframe{
+    width: 335px;
+    min-height:600px;
+}
+
 /* HAMBURGER */
 .menu-toggle{
     display:none;
